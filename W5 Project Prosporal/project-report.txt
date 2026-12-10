@@ -1,0 +1,7 @@
+# Student Project Report
+
+| Date | Time Spent (hours) | Description of Work |
+|---|---:|---|
+| December 8, 2026 | 7.5 | Developed the Personal Budget Calculator, created functions for income, expenses, balance, and expense categories. Worked on CSV saving and loading functionality. |
+| December 9, 2026 | 5.0 | Continued programming, tested calculations, created pytest tests, fixed issues with transaction data, and tested CSV saving and loading. |
+| | **12.5** | **Total time spent** |

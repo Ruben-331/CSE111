@@ -1,0 +1,42 @@
+# CSE 111 Proposal for a Student Chosen Program
+
+1. What is the title of your program?
+
+Personal Budget Calculator
+
+2. What real-world problem will your program address or help to solve?
+
+My program will help people keep track of their income and expenses. It will calculate how much money they earn, spend, and have left. Users will also be able to organize expenses into categories like food, transportation, and entertainment.
+
+3. What will you learn from developing this program?
+
+- How to create Python functions.
+- How to use lists and dictionaries.
+- How to get user input.
+- How to calculate totals.
+- How to read and write CSV files.
+- How to test functions using pytest.
+
+4. What Python modules will your program use?
+
+- csv
+- datetime
+
+5. List the names of functions you will need?
+
+- get_transaction()
+- calculate_total_income()
+- calculate_total_expenses()
+- calculate_balance()
+- summarize_expenses_by_category()
+- save_transactions()
+- load_transactions()
+- display_budget_summary()
+- main()
+
+6. List the names of the test functions you will write.
+
+- test_calculate_total_income()
+- test_calculate_total_expenses()
+- test_calculate_balance()
+- test_summarize_expenses_by_category()
